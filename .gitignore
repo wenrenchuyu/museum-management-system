@@ -1,0 +1,38 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java / Maven
+target/
+*.class
+*.jar
+!target/*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+!.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.pid
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Claude
+.claude/
+
+# Template files
+Oracle数据库课程设计报告.doc
+
+# Build output
+museum-frontend/dist/
